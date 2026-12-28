@@ -2,7 +2,7 @@
 
 randp is a C library providing an arc4random-compatible API over an AES-CTR PRNG.
 
-Before writing any prose, including code comments and chat replies, read @COMMENT-STYLE.md and follow its rules.
+Before writing any prose, including code comments, commit messages, and chat replies, read @COMMENT-STYLE.md and follow its rules.
 
 - Overview, design, and dependency version rationale: README.md
 - Test targets and their runtimes: tests/README.md
