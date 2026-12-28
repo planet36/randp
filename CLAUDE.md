@@ -1,4 +1,4 @@
-# CLAUDE.md
+# randp
 
 randp is a C library providing an arc4random-compatible API over an AES-CTR PRNG.
 
